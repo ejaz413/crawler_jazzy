@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<library path="fastech_hardware">
+  <class
+    name="fastech_hardware/FastechSystem"
+    type="fastech_hardware::FastechSystem"
+    base_class_type="hardware_interface::SystemInterface">
+    <description>FASTECH EziMOTIONPlusR single-axis linear ros2_control SystemInterface</description>
+  </class>
+</library>

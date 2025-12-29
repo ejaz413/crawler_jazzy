@@ -1,0 +1,30 @@
+{
+    "configurations": [
+        {
+            "browse": {
+                "databaseFilename": "${workspaceFolder}/.vscode/browse.vc.db",
+                "limitSymbolsToIncludedHeaders": false
+            },
+            "includePath": [
+                "/opt/ros/jazzy/include/**",
+                "/home/pavetech/crawler_ws/src/maxon_hardware/include/**",
+                "include/**",
+                "/usr/include/**",
+                "/opt/ros/jazzy/include/rclcpp",
+                "/opt/ros/jazzy/include/sensor_msgs",
+                "${workspaceFolder}/fastech_hardware/include/fastech_hardware",
+                "${workspaceFolder}/fastech_hardware/include",
+                "${workspaceFolder}/fastech_hardware/include/fastech_hardware/Include",
+                "/opt/ros/jazzy/include/joint_limits",
+                "/opt/ros/jazzy/include/libstatistics_collector",
+                "/opt/ros/jazzy/include/realtime_tools"
+            ],
+            "name": "ros2",
+            "intelliSenseMode": "gcc-x64",
+            "compilerPath": "/usr/bin/gcc",
+            "cStandard": "gnu11",
+            "cppStandard": "c++17"
+        }
+    ],
+    "version": 4
+}
