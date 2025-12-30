@@ -40,7 +40,7 @@
       <plugin>fastech_hardware/FastechSystem</plugin>
 
       <!-- Shared FASTECH communication parameters -->
-      <param name="port_name">ttyUSB0</param>   <!-- or /dev/ttyUSB0 depending on your code -->
+      <param name="port_name">ttyUSB1</param>   <!-- or /dev/ttyUSB0 depending on your code -->
       <param name="port_id">0</param>          <!-- same as your DLL config -->
       <param name="baudrate">115200</param>
     </hardware>

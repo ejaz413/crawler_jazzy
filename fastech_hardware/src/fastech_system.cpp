@@ -170,7 +170,7 @@ hardware_interface::CallbackReturn FastechSystem::on_init(const hardware_interfa
     return (it == info_.hardware_parameters.end()) ? def : it->second;
   };
 
-  port_name_ = get_hw("port_name", "ttyUSB0");
+  port_name_ = get_hw("port_name", "ttyUSB1");
   port_id_   = std::stoi(get_hw("port_id", get_hw("port_no", "1")));
   baudrate_  = static_cast<uint32_t>(std::stoul(get_hw("baudrate", "115200")));
 
